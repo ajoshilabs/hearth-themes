@@ -355,10 +355,10 @@
       "name": "Winter Cabin",
       "sub": "The owner's own animated cabin: a crackling fire, falling snow and steam, played as a smooth loop",
       "category": "Animated",
-      "version": 2,
-      "size": 1221510,
-      "sha256": "cb0418da0698dc4019a509c2d81a074d69dc467363d65e17d352dff70d2aa8f6",
-      "url": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/styles/winter-cabin-2.zip",
+      "version": 3,
+      "size": 2199805,
+      "sha256": "828ba8c1f45cc3125fc1189a16c28b5ed2d9a420f99ac77df3bea71f1fe91f7e",
+      "url": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/styles/winter-cabin-3.zip",
       "preview": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/previews/winter-cabin.jpg"
     },
     {
