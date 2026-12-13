@@ -11,4 +11,7 @@ and published here with `tools/publish_themes.sh`. Do not edit them by hand.
 **Fan themes** are fan-made, for personal use, and not affiliated with or endorsed by their owners:
 Hogwarts (Warner Bros., Wizarding World), Middle-earth (Middle-earth Enterprises, the Tolkien
 Estate, Warner Bros., New Line Cinema), Star Wars (Lucasfilm, Disney) and the two Fortnite looks
-(Epic Games). The film scenes were generated with AI. Each pack carries its own `CREDITS.md`.
+(Epic Games). The film scenes were generated with AI; posters come from TMDB (this product uses the
+TMDB API but is not endorsed or certified by TMDB); Fortnite pictures come from fortnite-api.com and
+the Fortnite wiki. Each pack carries its own `CREDITS.md` listing its sources in full. Do not sell
+them or publish them on an app store.
