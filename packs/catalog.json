@@ -353,12 +353,12 @@
       "id": "winter-cabin",
       "kind": "style",
       "name": "Winter Cabin",
-      "sub": "A real crackling fire, frosted windows and snow falling outside",
+      "sub": "The owner's own animated cabin: a crackling fire, falling snow and steam, played as a smooth loop",
       "category": "Animated",
-      "version": 1,
-      "size": 487211,
-      "sha256": "ba2701b29ec3e572e3abec2e33fecb47275b47a2a13cb834233527feb9f27b5b",
-      "url": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/styles/winter-cabin-1.zip",
+      "version": 2,
+      "size": 1221510,
+      "sha256": "cb0418da0698dc4019a509c2d81a074d69dc467363d65e17d352dff70d2aa8f6",
+      "url": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/styles/winter-cabin-2.zip",
       "preview": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/previews/winter-cabin.jpg"
     },
     {
