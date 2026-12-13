@@ -353,12 +353,12 @@
       "id": "space-lounge",
       "kind": "style",
       "name": "Space Lounge",
-      "sub": "The owner's own lounge in orbit: the Earth turning slowly past the window",
+      "sub": "Orbit Deck, alive: the Earth turns slowly past the window",
       "category": "Animated",
-      "version": 1,
-      "size": 2965401,
-      "sha256": "32673dcab976a2355f8750360d557ba29a5fa6e19dd11031c73d3712baa37750",
-      "url": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/styles/space-lounge-1.zip",
+      "version": 2,
+      "size": 1630549,
+      "sha256": "5be877f1e2e4d45b8e4f6ae460b55b7f244f51d3d1f21afb4ba1e5fdf87bf957",
+      "url": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/styles/space-lounge-2.zip",
       "preview": "https://raw.githubusercontent.com/ajoshilabs/hearth-themes/main/packs/previews/space-lounge.jpg"
     },
     {
